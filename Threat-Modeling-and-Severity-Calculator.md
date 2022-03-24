@@ -1,0 +1,1 @@
+# Welcome to the Threat Modeling and Severity Calculator wiki!
